@@ -1,10 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7C3AED,100:22D3EE&height=210&section=header&text=Samuel%20S%C3%A1nchez&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%C2%B7%20IA%20aplicada%20%C2%B7%20Game%20Dev&descSize=18&descAlignY=56"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7C3AED,100:22D3EE&height=210&section=header&text=Samuel%20S%C3%A1nchez&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Ing.%20en%20Sistemas%20Computacionales%20%C2%B7%20Desarrollador%20de%20software&descSize=18&descAlignY=56"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=50&lines=IA+con+fuentes%3A+RAG+con+NVIDIA+Nemotron;Juegos+de+f%C3%A1bricas+y+robots+en+Roblox;Sistemas+en+tiempo+real+con+mapas+y+telemetr%C3%ADa;Bots+para+comunidades+de+Discord)](https://git.io/typing-svg)
 
-<a href="https://www.linkedin.com/in/samuel-s%C3%A1nchez-terr%C3%B3n-78563a33b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://portafolio.toxska.com"><img src="https://img.shields.io/badge/Portafolio-portafolio.toxska.com-7C3AED?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/samsanchez02/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:sanchez.sm2002@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Villa%20Guerrero%2C%20MX-1F2937?style=flat-square&logo=googlemaps&logoColor=white"/>
 <img src="https://komarev.com/ghpvc/?username=SMZNOSK&style=flat-square&color=7C3AED&label=visitas"/>
@@ -13,8 +14,9 @@
 
 ## Hola, soy Samuel 👋
 
-Ingeniero en Sistemas Computacionales. Construyo software que tiene que funcionar en el mundo real: asistentes con IA que citan sus fuentes, juegos con mundos procedurales, bots para comunidades y flotas de transporte en un mapa en vivo. También diseño las interfaces, logos y videos de mis proyectos con la suite **ArtCraft**.
+Ingeniero en Sistemas Computacionales y desarrollador de software. Construyo software que tiene que funcionar en el mundo real: asistentes con IA que citan sus fuentes, juegos con mundos procedurales, bots para comunidades y flotas de transporte en un mapa en vivo. También diseño las interfaces, logos y videos de mis proyectos con la suite **ArtCraft**.
 
+- 🌐 **Portafolio:** [portafolio.toxska.com](https://portafolio.toxska.com), con una página por proyecto.
 - 🧠 **Ahora mismo:** Copiloto de Minecraft, RAG con NVIDIA Nemotron y pgvector.
 - 🎮 **En paralelo:** PROCEDIMENTAL, un juego de fábricas, robots y oleadas en Roblox.
 - 📡 **Aprendiendo:** CCNA, pfSense y patrones de arquitectura.
@@ -140,7 +142,7 @@ Ingeniero en Sistemas Computacionales. Construyo software que tiene que funciona
 
 ## 💼 Experiencia
 
-**Desarrollador Full-Stack y Operaciones Digitales**
+**Desarrollador de Software y Operaciones Digitales**
 
 - 📊 Monitoreo en tiempo real de flotas vehiculares con mapas y telemetría.
 - 📱 App POS offline con Flutter y ticketera térmica.
